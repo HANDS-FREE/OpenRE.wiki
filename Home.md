@@ -8,4 +8,4 @@
 
 # [5.OPENRE代码实战](https://github.com/XwLu/learngit/wiki/5.OPENRE%E4%BB%A3%E7%A0%81%E5%AE%9E%E6%88%98)
 
-# [6.OPENRE通信详解](https://github.com/XwLu/learngit/wiki/5.OPENRE%E4%BB%A3%E7%A0%81%E5%AE%9E%E6%88%98)
+# [6.OPENRE通信详解](https://github.com/HANDS-FREE/OpenRE/wiki/6.OPENRE%E9%80%9A%E4%BF%A1%E8%AF%A6%E8%A7%A3)
